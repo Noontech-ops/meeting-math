@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meeting Math — Watch Your Meeting Burn Money</title>
+  <meta name="description" content="See how much your meeting costs in real time. Add attendees, hit start, watch the dollars tick up.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Meeting Math</h1>
+  <p class="subtitle">Watch your meeting burn money in real time</p>
+
+  <div class="cost-display">
+    <div class="cost-label">Total Cost</div>
+    <div class="cost-value green">$0.00</div>
+    <div class="cost-per-min">$0.00/min</div>
+    <div class="elapsed">00:00</div>
+    <div class="milestone"></div>
+  </div>
+
+  <div class="controls">
+    <button id="start-btn" class="primary">Start Meeting</button>
+    <button id="reset-btn">Reset</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-label">Per Person</div>
+      <div class="stat-value" id="stat-per-person">$0.00</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Combined Rate</div>
+      <div class="stat-value" id="stat-hourly">$0/hr</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label" id="stat-next-label">Next Milestone</div>
+      <div class="stat-value" id="stat-next">--</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">30-min Projection</div>
+      <div class="stat-value" id="stat-proj">$0</div>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <span class="section-title">Attendees</span>
+    <span class="attendee-count">0 people</span>
+  </div>
+
+  <div class="presets"></div>
+  <div class="attendee-list"></div>
+
+  <form class="add-form">
+    <input type="text" name="name" placeholder="Name" autocomplete="off">
+    <input type="number" name="rate" placeholder="$/hr" class="rate-input" min="0" step="5">
+    <button type="submit">Add</button>
+  </form>
+
+  <button class="share-btn">Copy Summary</button>
+
+  <script src="calculator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
